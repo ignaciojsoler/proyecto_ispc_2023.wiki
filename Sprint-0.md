@@ -1,4 +1,4 @@
-# Sprint 0
+# Objetivos
 **_Fecha Inicio = 10/04/2023 -  Fecha de Fin = 21/04/2023_**
 
  _**--> revisar las Notas del Proyecto Final**_ https://acceso.ispc.edu.ar/mod/book/view.php?id=47053
