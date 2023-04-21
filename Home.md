@@ -1,6 +1,6 @@
 Bienvenido al proyecto_ispc_2023 Wiki!
 
-ISPC 2023 - Programador Web
+ISPC 2023 - Módulo Programador Web
 
 Integrantes:
 - CARRAZÁN, María José
