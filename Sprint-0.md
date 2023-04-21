@@ -52,4 +52,6 @@ En la reunión con el equipo se definieron las siguientes tareas para completar 
 
 # Reunión 20/4
 
-Segunda reunión que llevamos a cabo dentro del sprint, donde continuamos con la división y asignación de tareas, así como la revisión de las historias de usuario y priorización de las mismas. Nos enfocamos en la organización y planificación de nuestros pendientes para asegurarnos de cumplir con los plazos establecidos. La sesión nos permitió a tener un plan más claro y definido.
+Segunda reunión que llevamos a cabo dentro del sprint, donde continuamos con la división y asignación de tareas, así como la revisión de las historias de usuario y priorización de las mismas. 
+Nos enfocamos en la organización y planificación de nuestros pendientes para asegurarnos de cumplir con los plazos establecidos. 
+La sesión nos permitió a tener un plan más claro y definido.
