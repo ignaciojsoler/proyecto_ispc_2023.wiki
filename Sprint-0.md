@@ -14,7 +14,7 @@ Se les solicitará el proyecto que han trabajado y aplicado todos los contenidos
 La “consultora ISPC”, solicita  en esta oportunidad, **incorporar un módulo de e-commerce para comercializar sus productos y/o servicios online.**
 
 
-***
+**
 
 **Antes de comenzar**
 1. **Definir Scrum Master inicial** y registrarse cada integrante faltante dentro del repositorio a trabajar. 
@@ -22,7 +22,7 @@ La “consultora ISPC”, solicita  en esta oportunidad, **incorporar un módulo
 3. Revisar la estructura web Semántica, responsive (RWD)
 
 
-***
+**
 
 **Pasos a seguir de acuerdo a las Fases del Ciclo de Vida de un Software:**
 
@@ -31,7 +31,7 @@ La “consultora ISPC”, solicita  en esta oportunidad, **incorporar un módulo
 2. Plantear Historias de Usuarios y Tareas dependientes de las US para incorporarlas en el repositorio remoto GitHub. (Issues y Milestones) - Tener en cuenta la redacción adecuada para las US y nomenclatura, ej “#US01 Como usuario quiero ingresar al carrito para poder comprar”  
 3. Definir tareas dentro de las Historias de Usuario (GITHUB) ej dentro de las ISSUES  #TK01 revisar IEEE830.
 
-***
+**
 
 NOTA ACLARATORIA: El documento a enviar con lo solicitado en el modelo, además ya ir trabajando en el repo con los puntos del Análisis para que podamos avanzar con tiempo comodos.
 
