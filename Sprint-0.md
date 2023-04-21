@@ -37,7 +37,7 @@ NOTA ACLARATORIA: El documento a enviar con lo solicitado en el modelo, además 
 
 ***
 
-# Sprint planning 10/4
+# Sprint planning
 
 El día lunes 10/4 se realizó la primera sesión de sprint planning.
 
