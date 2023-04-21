@@ -1,4 +1,4 @@
-El día lunes 10/4 se realizó la primera sesión de sprint planning.
+El día lunes 17/4 se realizó la primera sesión de sprint planning.
 
 En la reunión con el equipo se definieron las siguientes tareas para completar los objetivos del sprint 0:
 - Designamos a un Scrum Master inicial: Ignacio Soler.
