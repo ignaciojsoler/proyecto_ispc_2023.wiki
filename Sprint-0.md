@@ -61,4 +61,6 @@ La sesión nos permitió tener un plan más claro y definido.
 
 ![Captura1](https://user-images.githubusercontent.com/71905710/233681783-b261810f-d5f2-4f6b-98ce-5d0f5f419948.JPG)
 
+***
+
 
