@@ -35,13 +35,13 @@ La “consultora ISPC”, solicita  en esta oportunidad, **incorporar un módulo
 
 NOTA ACLARATORIA: El documento a enviar con lo solicitado en el modelo, además ya ir trabajando en el repo con los puntos del Análisis para que podamos avanzar con tiempo comodos.
 
+***
+
 # Sprint planning 10/4
 
 ***
 
-## El día lunes 10/4 se realizó la primera sesión de sprint planning.
-
-***
+El día lunes 10/4 se realizó la primera sesión de sprint planning.
 
 En la reunión con el equipo se definieron las siguientes tareas para completar los objetivos del sprint 0:
 - Designamos a un Scrum Master inicial: Ignacio Soler.
