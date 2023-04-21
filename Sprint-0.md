@@ -1,5 +1,5 @@
 # Objetivos
-**_Fecha Inicio = 10/04/2023 -  Fecha de Fin = 21/04/2023_**
+**_Fecha Inicio = 10/04/2023 - Fecha de Fin = 21/04/2023_**
 
  _**--> revisar las Notas del Proyecto Final**_ https://acceso.ispc.edu.ar/mod/book/view.php?id=47053
 
@@ -37,21 +37,28 @@ NOTA ACLARATORIA: El documento a enviar con lo solicitado en el modelo, además 
 
 ***
 
-# Sprint planning
+# Sprint planning 17/04
 
-El día lunes 10/4 se realizó la primera sesión de sprint planning.
+El día lunes 17/4 se realizó la primera sesión de sprint planning.
 
-En la reunión con el equipo se definieron las siguientes tareas para completar los objetivos del sprint 0:
+En la reunión con el equipo ya conformado, se definieron las tareas para completar los objetivos del sprint 0:
 - Designamos a un Scrum Master inicial: Ignacio Soler.
 - Registramos cada integrante dentro del repositorio a trabajar.
 - Revisamos la documentación IEEE830 y retomamos el proyecto desde allí para seguir documentando los avances en esta nueva etapa.
 - Revisamos las historias de usuario del año pasado y definimos los requerimientos para el nuevo módulo de e-commerce.
 - Planteamos nuevas Historias de Usuarios y Tareas dependientes.
 
+![sprint0-reunion1 18-04-3](https://user-images.githubusercontent.com/71905710/233682009-532985c8-1483-48b0-bdb4-c7404a60dbc1.jpg)
+
 ***
 
 # Reunión 20/4
 
-Segunda reunión que llevamos a cabo dentro del sprint, donde continuamos con la división y asignación de tareas, así como la revisión de las historias de usuario y priorización de las mismas. 
+Segunda reunión que llevamos a cabo dentro del sprint, donde continuamos con la división y asignación de tareas, así como la revisión de las historias de usuario y priorización de las mismas.
+
 Nos enfocamos en la organización y planificación de nuestros pendientes para asegurarnos de cumplir con los plazos establecidos. 
 La sesión nos permitió a tener un plan más claro y definido.
+
+![Captura1](https://user-images.githubusercontent.com/71905710/233681783-b261810f-d5f2-4f6b-98ce-5d0f5f419948.JPG)
+
+
