@@ -6,7 +6,5 @@ Integrantes:
 - CARRAZÁN, María José
 - DI BELLA, Maximiliano Dante
 - FERNANDEZ, Juan
-- MATORRA, Jonathan
-- ROSSO, Claudio
 - SOLER, Ignacio
 - SOLER, Lucía
