@@ -5,9 +5,9 @@ https://app.moqups.com/fxf1aLP4TXDJkVyUJLNhLqMpNhVWYGsZ/edit/page/ac2a2a47a
 * Definir roles en cada Sprint
 * Maxi, Juan y Lucia: Responsive
 * María: BD
-*Nacho: evaluar modularización y doc de backend
-*TODOS: revisar Diagrama de Clases y Casos de Uso que hizo María
-*TODOS: C/u crear branch
+* Nacho: evaluar modularización y doc de backend
+* TODOS: revisar Diagrama de Clases y Casos de Uso que hizo María
+* TODOS: Cada uno debe crear su branch.
 
 ![20-04 1](https://user-images.githubusercontent.com/71905710/235928744-7ea641f4-deda-47e0-9f89-36b80a6c68f1.JPG)
 
