@@ -1,16 +1,37 @@
-# Reunión 25/04
-* Revisar base de datos
-enlaces: https://app.moqups.com/fxf1aLP4TXDJkVyUJLNhLqMpNhVWYGsZ/edit/page/ab383a7ae
-https://app.moqups.com/fxf1aLP4TXDJkVyUJLNhLqMpNhVWYGsZ/edit/page/ac2a2a47a
-* Definir roles en cada Sprint
-* Maxi, Juan y Lucia: Responsive
-* María: BD
-* Nacho: evaluar modularización y doc de backend
-* TODOS: revisar Diagrama de Clases y Casos de Uso que hizo María
-* TODOS: Cada uno debe crear su branch.
+# Objetivos
+**Fecha Inicio = 24/04/2023 -  Fecha de Fin = 05/05/2023**
 
-![20-04 1](https://user-images.githubusercontent.com/71905710/235928744-7ea641f4-deda-47e0-9f89-36b80a6c68f1.JPG)
+Este proyecto tiene como objetivo entrenar sus habilidades en la creación de una aplicación/sitio Web completa (SPA con Angular, consumo de API y POO con Django-Python) y reflejar la realidad de los desafíos técnicos para el puesto de desarrollador FullStack. 
 
+Con este proyecto podrás entrenar tu lógica, organización de proyectos, mejores prácticas y los conceptos adquiridos durante tu recorrido en el cursado del módulo.
+
+**Punto inicial de Implementación FRONTEND**
+
+Convertir los archivos .html del proyecto previo, en una SPA en Angular con módulos (Layouts/Shared y Pages son un ejemplo) con sus components correspondientes. (HOME, REGISTRO, LOGIN, DASHBOARD)
+
+Crear módulos y componentes para la tienda virtual o ecommerce. (PRODUCTO o SERVICIOS, PRODUCTO INDIVIDUAL, COMPRA).
+
+Incorporar la navegabilidad de la aplicación mediante Routing con Angular.
+
+**Diseño del BACKEND**
+
+Subir en la carpeta documentación las tablas actualizadas de la base de datos: 
+
+Diseño conceptual al que ya hemos visto como DER: Diagrama Entidad-Relación.
+Diseño Lógico que consta de la Normalización y el Modelo Relacional.
+Diseño Físico que es el script legible de la DB en MySQL.
+Crear un Diagrama de Clases y Casos de Uso para facilitar el modelado en POO.
+
+**GESTION DE PROYECTO**
+
+Subir al repo grupal en GitHub, mediante comandos GIT desde el local, pueden crearla en una branch por desarrollador para que cada uno tenga una copia, o directamente crear una branch FEATURE, para actualizar los cambios que no se encuentran aún en condiciones de incorporarse a la branch DEVELOP.
+
+En GitHub, mediante la sección WIKI deben reflejar los avances individuales y de equipo en relación a Scrum (Ceremonias, roles, historias de usuarios, etc). Actualizar IEEE830.
+
+ “FEATURE” son las branchs en las que se trabaja la mayor parte del tiempo. Cuando no se utilizan más se borran.
+ “DEVELOP" es la branch donde se mantiene la versión de desarrollo más estable y reciente. La que es candidata para pasar a ser la principal (MAIN).
+La branch “MAIN” o “MASTER” es la que suele usarse para mantener las versiones estables (productivas) de nuestros proyectos. Listas para salir a producción.
+Estas son algunas CONVENCIONES más usadas para trabajar con branchs en proyectos de desarrollo de software.
 
 ***
 
