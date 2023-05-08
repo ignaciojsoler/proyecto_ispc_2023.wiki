@@ -41,3 +41,12 @@ Estas son algunas CONVENCIONES más usadas para trabajar con branchs en proyecto
 
 ![02-05](https://user-images.githubusercontent.com/71905710/235928874-69ddddc6-452d-4ba0-b24e-005ecc9e0d49.JPG)
 
+
+***
+
+# Reunión 05/05
+
+![meet-05-05-23](https://user-images.githubusercontent.com/71905710/236712910-bd17fde9-0057-4423-bb4b-b3a21237b21e.JPG)
+
+
+
