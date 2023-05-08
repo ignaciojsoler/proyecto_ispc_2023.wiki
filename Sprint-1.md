@@ -54,7 +54,7 @@ El día 2 de mayo se llevo a cabo la segunda reunión del Sprint 1. Durante el e
 
 Ignacio nos mostro como implementar y utilizar componentes y módulos en Angular.
 
-Se propuso crear componentes para cada página y las estructuras y secciones que se replican en las distintas páginas.   
+Se propuso crear un componente por cada página y otros componentes para las estructuras y secciones que se replican en las distintas páginas (ej: header, footer, etc); además se dialogo sobre la navegabilidad aplicando el routing con Angular  
 
 
 
@@ -65,7 +65,9 @@ Se propuso crear componentes para cada página y las estructuras y secciones que
 
 # Reunión 05/05
 
-Durante el Encuentro 
+Durante el Encuentro del 5 de mayo se hizo una puesta en común con los avances del sprint y nos enfocamos en organizar y planificar los pendientes para cumplir con la entrega.
+
+Además se trabajo en resolver los errores que fueron surgiendo en el despliegue del proyecto.
 
 ![meet-05-05-23](https://user-images.githubusercontent.com/71905710/236712910-bd17fde9-0057-4423-bb4b-b3a21237b21e.JPG)
 
