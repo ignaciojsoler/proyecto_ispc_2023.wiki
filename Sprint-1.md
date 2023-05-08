@@ -35,7 +35,8 @@ Estas son algunas CONVENCIONES más usadas para trabajar con branchs en proyecto
 
 ***
 # Reunión 25/4
-Tareas
+El día lunes 25 de abril se realizó la primer planificación del Sprint 1. En el Sprint se dialogo sobre hacer una rotación de Scrum Master y se propuso a Maximiliano ejercer el rol.
+En equipo se propusieron las siguientes tareas:
 * Revisar base de datos enlaces: https://app.moqups.com/fxf1aLP4TXDJkVyUJLNhLqMpNhVWYGsZ/edit/page/ab383a7ae https://app.moqups.com/fxf1aLP4TXDJkVyUJLNhLqMpNhVWYGsZ/edit/page/ac2a2a47a
 * Definir roles en cada Sprint.
 * Maxi, Juan y Lucia: Responsive.
@@ -56,6 +57,8 @@ Tareas
 ***
 
 # Reunión 05/05
+
+Durante el Encuentro 
 
 ![meet-05-05-23](https://user-images.githubusercontent.com/71905710/236712910-bd17fde9-0057-4423-bb4b-b3a21237b21e.JPG)
 
