@@ -50,12 +50,12 @@ En equipo se propusieron las siguientes tareas:
 
 # Reunión 02/05
 
-El día 2 de mayo se llevo a cabo la segunda reunión del Sprint 1. Durante el encuentro Ignacio nos mostro como implementar y utilizar componentes y módulos en Angular.
-Se propuso crear distintos componentes para 
-header
-footer
-ng create component pages/home
-ng create component pages/contacto
+El día 2 de mayo se llevo a cabo la segunda reunión del Sprint 1. Durante el encuentro se mostraron los avances de los integrantes y se propusieron pautas para el diseño de los distintos componentes.
+
+Ignacio nos mostro como implementar y utilizar componentes y módulos en Angular.
+
+Se propuso crear componentes para cada página y las estructuras y secciones que se replican en las distintas páginas.   
+
 
 
 ![02-05](https://user-images.githubusercontent.com/71905710/235928874-69ddddc6-452d-4ba0-b24e-005ecc9e0d49.JPG)
