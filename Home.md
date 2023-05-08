@@ -9,4 +9,4 @@ Integrantes:
 - SOLER, Ignacio
 - SOLER, Lucía
 
-Sitio We Fix: https://wefix-ispc.vercel.app/home
+Sitio We Fix: https://proyecto-ispc-2023.vercel.app/home
