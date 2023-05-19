@@ -27,3 +27,18 @@ En GitHub, mediante la sección WIKI deben reflejar los avances individuales y d
 
 _Estas son algunas CONVENCIONES más usadas para trabajar con branchs en proyectos de desarrollo de software._
 
+
+***
+
+# Reunión 11/11
+
+El jueves 11 realizamos la primer reunión de planificación del 2do sprint, durante la cual:
+- Seleccionamos un nuevo Scrum Master, quedando Lucía Soler a cargo de este rol en esta ocasión. 
+- Hicimos un repaso general de los objetivos y requerimientos propuestos para este sprint.
+- Revisamos el estado actual de nuestro proyecto.
+- Dividimos las nuevas tareas con las que va a avanzar cada uno en la semana.
+
+
+![11-05-23](https://github.com/ignaciojsoler/proyecto_ispc_2023/assets/71905710/87ded69a-9dbd-46ee-99a9-107ab3e38271)
+
+
