@@ -30,7 +30,7 @@ _Estas son algunas CONVENCIONES más usadas para trabajar con branchs en proyect
 
 ***
 
-# Reunión 11/11
+# Reunión 11/05
 
 El jueves 11 realizamos la primer reunión de planificación del 2do sprint, durante la cual:
 - Seleccionamos un nuevo Scrum Master, quedando Lucía Soler a cargo de este rol en esta ocasión. 
