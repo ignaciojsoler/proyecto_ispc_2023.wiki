@@ -1,7 +1,7 @@
 # Sprint 3 
 Fecha Inicio = 22/05/2023 -  Fecha de Fin = 04/06/2023 
 
-### Requerimientos en Incremento al producto
+# Objetivos
 ## Frontend:
 -Incorporar formularios reactivos de Registro y Login para la autenticación y formularios para la manipulación (Alta) de servicios/productos/suscripción, según el caso con sus respectivas validaciones. 
 Diseño de los formularios:
@@ -27,7 +27,7 @@ Los datos serán consumidos desde la Base de datos MySQL.
 OPCIONAL: Token validación del login con JWT.
 
 
-GESTION DE PROYECTO
+## GESTION DE PROYECTO
 Subir al repo grupal en GitHub, mediante comandos GIT desde el local, pueden crearla en una branch por desarrollador para que cada uno tenga una copia, o directamente crear una branch FEATURE, para actualizar los cambios que no se encuentran aún en condiciones de incorporarse a la branch DEVELOP.
 
 En GitHub, mediante la sección WIKI deben reflejar los avances individuales y de equipo en relación a Scrum (Ceremonias, roles, historias de usuarios, etc). Actualizar IEEE830.
