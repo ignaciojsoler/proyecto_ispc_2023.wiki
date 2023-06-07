@@ -1,6 +1,16 @@
+# Integrantes:
+
+### Conformación del Grupo para este Sprint:
+* CARRAZÁN, María José
+* DI BELLA, Maximiliano Dante
+* SOLER, Ignacio
+* SOLER, Lucía
+
+
+***
+
 # Sprint 3 
 Fecha Inicio = 22/05/2023 -  Fecha de Fin = 04/06/2023 
-
 
 # Objetivos
 ## Frontend:
