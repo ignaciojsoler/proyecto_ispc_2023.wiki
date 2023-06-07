@@ -53,7 +53,7 @@ Estas son algunas CONVENCIONES más usadas para trabajar con branchs en proyecto
 
 ***
 
-## Reuniones:
+# Reuniones:
 
 ### Reunión 29/05/2023
 En en esta reunión nos pusimos al día con las tareas del sprint e hicimos ajustes en cuanto a la repartición de las mismas.
