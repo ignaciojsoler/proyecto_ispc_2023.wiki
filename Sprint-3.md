@@ -9,10 +9,9 @@
 
 ***
 
-# Sprint 3 
+# Objetivos:
 Fecha Inicio = 22/05/2023 -  Fecha de Fin = 04/06/2023 
 
-# Objetivos
 ## Frontend:
 -Incorporar formularios reactivos de Registro y Login para la autenticación y formularios para la manipulación (Alta) de servicios/productos/suscripción, según el caso con sus respectivas validaciones. 
 Diseño de los formularios:
@@ -50,17 +49,6 @@ Para el cierre de cada SPRINT si deberá realizarse un MERGE a la rama MAIN/MAST
 Estas son algunas CONVENCIONES más usadas para trabajar con branchs en proyectos de desarrollo de software.
 
 *** NOTA: para agilizar la vista del proyecto y simular una presentación de una "Demo" será necesario que el grupo completo realice una presentación del producto (MVP) con las funcionalidades incorporadas hasta el momento del cierre de Sprint.
-
-
-***
-
-## Integrantes:
-
-### Conformación del Grupo para este Sprint:
-* CARRAZÁN, María José
-* DI BELLA, Maximiliano Dante
-* SOLER, Ignacio
-* SOLER, Lucía
 
 
 ***
