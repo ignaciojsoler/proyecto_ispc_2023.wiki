@@ -35,8 +35,24 @@ En GitHub, mediante la sección WIKI deben reflejar los avances individuales y d
 
 _Estas son algunas CONVENCIONES más usadas para trabajar con branchs en proyectos de desarrollo de software._
 
+
 ***
-# Reunión 25/4
+
+# Integrantes:
+
+## Conformación del Grupo para este Sprint:
+* CARRAZÁN, María José
+* DI BELLA, Maximiliano Dante
+* FERNANDEZ, Juan
+* SOLER, Ignacio
+* SOLER, Lucía
+
+
+***
+
+# Reuniones:
+
+## Reunión 25/4
 El día lunes 25 de abril se realizó la primer planificación del Sprint 1. En el Sprint se dialogo sobre hacer una rotación de Scrum Master y se propuso a Maximiliano ejercer el rol.
 En equipo se propusieron las siguientes tareas:
 * Revisar base de datos enlaces: https://app.moqups.com/fxf1aLP4TXDJkVyUJLNhLqMpNhVWYGsZ/edit/page/ab383a7ae https://app.moqups.com/fxf1aLP4TXDJkVyUJLNhLqMpNhVWYGsZ/edit/page/ac2a2a47a
@@ -50,7 +66,7 @@ En equipo se propusieron las siguientes tareas:
 
 ![sprint1_25abr](https://user-images.githubusercontent.com/34041330/236714391-8297a2d4-0c60-4b4b-8769-a2e4acf32ac6.jpg)
 
-# Reunión 02/05
+## Reunión 02/05
 
 El día 2 de mayo se llevo a cabo la segunda reunión del Sprint 1. Durante el encuentro se mostraron los avances de los integrantes y se propusieron pautas para el diseño de los distintos componentes.
 
@@ -63,9 +79,7 @@ Se propuso crear un componente por cada página y otros componentes para las est
 ![02-05](https://user-images.githubusercontent.com/71905710/235928874-69ddddc6-452d-4ba0-b24e-005ecc9e0d49.JPG)
 
 
-***
-
-# Reunión 05/05
+## Reunión 05/05
 
 Durante el Encuentro del 5 de mayo se hizo una puesta en común con los avances del sprint y nos enfocamos en organizar y planificar los pendientes para cumplir con la entrega.
 
