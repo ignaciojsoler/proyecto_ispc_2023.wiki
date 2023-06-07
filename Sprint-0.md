@@ -1,3 +1,17 @@
+# Integrantes:
+
+### Conformación del Grupo para este Sprint:
+* CARRAZÁN, María José
+* DI BELLA, Maximiliano Dante
+* FERNANDEZ, Juan
+* MATORRA, Jonathan
+* ROSSO, Claudio
+* SOLER, Ignacio
+* SOLER, Lucía
+
+
+***
+
 # Objetivos
 **_Fecha Inicio = 10/04/2023 - Fecha de Fin = 21/04/2023_**
 
@@ -30,9 +44,12 @@ La “consultora ISPC”, solicita  en esta oportunidad, **incorporar un módulo
 
 NOTA ACLARATORIA: El documento a enviar con lo solicitado en el modelo, además ya ir trabajando en el repo con los puntos del Análisis para que podamos avanzar con tiempo cómodos.
 
+
 ***
 
-# Sprint planning 12/04
+# Reuniones:
+
+## Sprint planning 12/04
 
 El día lunes 12/4 se realizó la primera sesión de sprint planning.
 
@@ -45,9 +62,8 @@ En la reunión con el equipo ya conformado, se definieron las tareas para comple
 
 ![sprint0-reunion1 18-04-3](https://user-images.githubusercontent.com/71905710/233682009-532985c8-1483-48b0-bdb4-c7404a60dbc1.jpg)
 
-***
 
-# Reunión 20/4
+## Reunión 20/4
 
 Segunda reunión que llevamos a cabo dentro del sprint, donde continuamos con la división y asignación de tareas, así como la revisión de las historias de usuario y priorización de las mismas.
 
@@ -56,6 +72,5 @@ La sesión nos permitió tener un plan más claro y definido.
 
 ![Captura1](https://user-images.githubusercontent.com/71905710/233681783-b261810f-d5f2-4f6b-98ce-5d0f5f419948.JPG)
 
-***
 
 
