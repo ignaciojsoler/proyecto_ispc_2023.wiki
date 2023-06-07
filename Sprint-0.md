@@ -27,7 +27,7 @@ La “consultora ISPC”, solicita  en esta oportunidad, **incorporar un módulo
 
 **
 
-### Antes de comenzar
+## Antes de comenzar
 1. **Definir Scrum Master inicial** y registrarse cada integrante faltante dentro del repositorio a trabajar. 
 2. Revisar **documentación IEEE830** si está completa y retomar desde allí para esta nueva etapa seguir documentando los avances.
 3. Revisar la estructura web Semántica, responsive (RWD)
@@ -37,7 +37,7 @@ La “consultora ISPC”, solicita  en esta oportunidad, **incorporar un módulo
 
 **Pasos a seguir de acuerdo a las Fases del Ciclo de Vida de un Software:**
 
-### Análisis
+## Análisis
 1. Definir requerimientos para el nuevo módulo a desarrollar e-commerce (colocarlos en el Product Backlog del Project), a su vez revisar si han cumplimentado todos los requerimientos previos, realizando mejoras del mismo
 2. Plantear Historias de Usuarios y Tareas dependientes de las US para incorporarlas en el repositorio remoto GitHub. (Issues y Milestones) - Tener en cuenta la redacción adecuada para las US y nomenclatura, ej. “#US01 Como usuario quiero ingresar al carrito para poder comprar”  
 3. Definir tareas dentro de las Historias de Usuario (GITHUB) ej. dentro de las ISSUES  #TK01 revisar IEEE830.
