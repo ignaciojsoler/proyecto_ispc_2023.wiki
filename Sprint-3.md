@@ -55,12 +55,12 @@ Estas son algunas CONVENCIONES más usadas para trabajar con branchs en proyecto
 
 # Reuniones:
 
-### Reunión 29/05/2023
+## Reunión 29/05/2023
 En en esta reunión nos pusimos al día con las tareas del sprint e hicimos ajustes en cuanto a la repartición de las mismas.
  
 ![reunion29-5](https://github.com/ignaciojsoler/proyecto_ispc_2023/assets/95719903/a4a925fa-a6bf-40a6-9ec2-89c969b80536)
 
-### Reunión 01/06/2023
+## Reunión 01/06/2023
 En esta reunión aprovechamos para compartir nuestros avances y sacar dudas con respecto a tareas del proyecto. 
 
 ![reunion2](https://github.com/ignaciojsoler/proyecto_ispc_2023/assets/95719903/a9f1549c-714f-46d2-9247-8f6043125013)
