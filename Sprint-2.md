@@ -1,6 +1,17 @@
-_Fecha Inicio = 08/05/2023 - Fecha de Fin = 21/05/2023_
+# Integrantes:
+
+### Conformación del Grupo para este Sprint:
+* CARRAZÁN, María José
+* DI BELLA, Maximiliano Dante
+* FERNANDEZ, Juan
+* SOLER, Ignacio
+* SOLER, Lucía
+
+
+***
 
 # Objetivos
+_Fecha Inicio = 08/05/2023 - Fecha de Fin = 21/05/2023_
 
 ### Frontend 
 El goal de este sprint es construir un frontend dinámico. Por ello, se requiere crear servicios que provean los datos a los componentes. Para lograrlo, los servicios deben  consumir una API Rest de prueba (Ej. [https://www.npmjs.com/package/json-server](https://www.npmjs.com/package/json-server)).
@@ -30,17 +41,6 @@ _Estas son algunas CONVENCIONES más usadas para trabajar con branchs en proyect
 
 ***
 
-# Integrantes:
-
-### Conformación del Grupo para este Sprint:
-* CARRAZÁN, María José
-* DI BELLA, Maximiliano Dante
-* FERNANDEZ, Juan
-* SOLER, Ignacio
-* SOLER, Lucía
-
-
-***
 # Reuniones:
 
 ## Reunión 11/05
@@ -50,7 +50,6 @@ El jueves 11 realizamos la primer reunión de planificación del 2do sprint, dur
 - Hicimos un repaso general de los objetivos y requerimientos propuestos para este sprint.
 - Revisamos el estado actual de nuestro proyecto.
 - Dividimos las nuevas tareas con las que va a avanzar cada uno en la semana.
-
 
 ![11-05-23](https://github.com/ignaciojsoler/proyecto_ispc_2023/assets/71905710/87ded69a-9dbd-46ee-99a9-107ab3e38271)
 
