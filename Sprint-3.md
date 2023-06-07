@@ -1,6 +1,7 @@
 # Sprint 3 
 Fecha Inicio = 22/05/2023 -  Fecha de Fin = 04/06/2023 
 
+
 # Objetivos
 ## Frontend:
 -Incorporar formularios reactivos de Registro y Login para la autenticación y formularios para la manipulación (Alta) de servicios/productos/suscripción, según el caso con sus respectivas validaciones. 
@@ -27,7 +28,7 @@ Los datos serán consumidos desde la Base de datos MySQL.
 OPCIONAL: Token validación del login con JWT.
 
 
-## GESTION DE PROYECTO
+## Gestión de Proyecto:
 Subir al repo grupal en GitHub, mediante comandos GIT desde el local, pueden crearla en una branch por desarrollador para que cada uno tenga una copia, o directamente crear una branch FEATURE, para actualizar los cambios que no se encuentran aún en condiciones de incorporarse a la branch DEVELOP.
 
 En GitHub, mediante la sección WIKI deben reflejar los avances individuales y de equipo en relación a Scrum (Ceremonias, roles, historias de usuarios, etc). Actualizar IEEE830.
@@ -40,16 +41,30 @@ Estas son algunas CONVENCIONES más usadas para trabajar con branchs en proyecto
 
 *** NOTA: para agilizar la vista del proyecto y simular una presentación de una "Demo" será necesario que el grupo completo realice una presentación del producto (MVP) con las funcionalidades incorporadas hasta el momento del cierre de Sprint.
 
+
 ***
 
-## Reuniones 
+## Integrantes:
+
+### Conformación del Grupo para este Sprint:
+* CARRAZÁN, María José
+* DI BELLA, Maximiliano Dante
+* SOLER, Ignacio
+* SOLER, Lucía
+
+
+***
+
+## Reuniones:
 
 ### Reunión 29/05/2023
-En en esta reunión nos pusimos al día con las tareas del sprint e hicimos ajustes en cuanto a la repartición de las mismas. 
+En en esta reunión nos pusimos al día con las tareas del sprint e hicimos ajustes en cuanto a la repartición de las mismas.
+ 
 ![reunion29-5](https://github.com/ignaciojsoler/proyecto_ispc_2023/assets/95719903/a4a925fa-a6bf-40a6-9ec2-89c969b80536)
 
 ### Reunión 01/06/2023
 En esta reunión aprovechamos para compartir nuestros avances y sacar dudas con respecto a tareas del proyecto. 
+
 ![reunion2](https://github.com/ignaciojsoler/proyecto_ispc_2023/assets/95719903/a9f1549c-714f-46d2-9247-8f6043125013)
 
 
