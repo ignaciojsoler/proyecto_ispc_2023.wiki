@@ -1,3 +1,15 @@
+# Integrantes:
+
+### Conformación del Grupo para este Sprint:
+* CARRAZÁN, María José
+* DI BELLA, Maximiliano Dante
+* FERNANDEZ, Juan
+* SOLER, Ignacio
+* SOLER, Lucía
+
+
+***
+
 # Objetivos
 
 _Fecha Inicio = 24/04/2023 -  Fecha de Fin = 05/05/2023_
@@ -27,25 +39,13 @@ Subir en la carpeta documentación las tablas actualizadas de la base de datos:
 
 Subir al repo grupal en GitHub, mediante comandos GIT desde el local, pueden crearla en una branch por desarrollador para que cada uno tenga una copia, o directamente crear una branch FEATURE, para actualizar los cambios que no se encuentran aún en condiciones de incorporarse a la branch DEVELOP.
 
-En GitHub, mediante la sección WIKI deben reflejar los avances individuales y de equipo en relación a Scrum (Ceremonias, roles, historias de usuarios, etc). Actualizar IEEE830.
+En GitHub, mediante la sección WIKI deben reflejar los avances individuales y de equipo en relación a Scrum (Ceremonias, roles, historias de usuarios, etc.). Actualizar IEEE830.
 
 * “FEATURE” son las branchs en las que se trabaja la mayor parte del tiempo. Cuando no se utilizan más se borran.
 * “DEVELOP" es la branch donde se mantiene la versión de desarrollo más estable y reciente. La que es candidata para pasar a ser la principal (MAIN).
 * La branch “MAIN” o “MASTER” es la que suele usarse para mantener las versiones estables (productivas) de nuestros proyectos. Listas para salir a producción.
 
 _Estas son algunas CONVENCIONES más usadas para trabajar con branchs en proyectos de desarrollo de software._
-
-
-***
-
-# Integrantes:
-
-## Conformación del Grupo para este Sprint:
-* CARRAZÁN, María José
-* DI BELLA, Maximiliano Dante
-* FERNANDEZ, Juan
-* SOLER, Ignacio
-* SOLER, Lucía
 
 
 ***
@@ -72,9 +72,7 @@ El día 2 de mayo se llevo a cabo la segunda reunión del Sprint 1. Durante el e
 
 Ignacio nos mostro como implementar y utilizar componentes y módulos en Angular.
 
-Se propuso crear un componente por cada página y otros componentes para las estructuras y secciones que se replican en las distintas páginas (ej: header, footer, etc); además se dialogo sobre la navegabilidad aplicando el routing con Angular  
-
-
+Se propuso crear un componente por cada página y otros componentes para las estructuras y secciones que se replican en las distintas páginas (ej: header, footer, etc.); además se dialogo sobre la navegabilidad aplicando el routing con Angular  
 
 ![02-05](https://user-images.githubusercontent.com/71905710/235928874-69ddddc6-452d-4ba0-b24e-005ecc9e0d49.JPG)
 
