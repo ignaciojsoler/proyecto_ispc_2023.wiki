@@ -18,7 +18,7 @@ Este proyecto tiene como objetivo entrenar sus habilidades en la creación de un
 
 Con este proyecto podrás entrenar tu lógica, organización de proyectos, mejores prácticas y los conceptos adquiridos durante tu recorrido en el cursado del módulo.
 
-### Punto inicial de Implementación Frontend
+## Punto inicial de Implementación Frontend
 
 Convertir los archivos .html del proyecto previo, en una SPA en Angular con módulos (Layouts/Shared y Pages son un ejemplo) con sus components correspondientes. (HOME, REGISTRO, LOGIN, DASHBOARD)
 
@@ -26,7 +26,7 @@ Crear módulos y componentes para la tienda virtual o ecommerce. (PRODUCTO o SER
 
 Incorporar la navegabilidad de la aplicación mediante Routing con Angular.
 
-### Diseño del Backend
+## Diseño del Backend
 
 Subir en la carpeta documentación las tablas actualizadas de la base de datos: 
 
@@ -35,7 +35,7 @@ Subir en la carpeta documentación las tablas actualizadas de la base de datos:
 * Diseño Físico que es el script legible de la DB en MySQL.
 * Crear un Diagrama de Clases y Casos de Uso para facilitar el modelado en POO.
 
-### Gestión de Proyecto
+## Gestión de Proyecto
 
 Subir al repo grupal en GitHub, mediante comandos GIT desde el local, pueden crearla en una branch por desarrollador para que cada uno tenga una copia, o directamente crear una branch FEATURE, para actualizar los cambios que no se encuentran aún en condiciones de incorporarse a la branch DEVELOP.
 
